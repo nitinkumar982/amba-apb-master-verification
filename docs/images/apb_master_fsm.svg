@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<text x="450" y="28" text-anchor="middle" font-size="20" font-weight="bold">apb_master FSM</text>
+<circle cx="120" cy="170" r="62" fill="#d6eaf8" stroke="#333" stroke-width="1.8"/>
+<text x="120" y="176" text-anchor="middle" font-size="17" font-weight="bold">IDLE</text>
+<circle cx="450" cy="170" r="62" fill="#d6eaf8" stroke="#333" stroke-width="1.8"/>
+<text x="450" y="176" text-anchor="middle" font-size="17" font-weight="bold">SETUP</text>
+<circle cx="780" cy="170" r="62" fill="#d6eaf8" stroke="#333" stroke-width="1.8"/>
+<text x="780" y="176" text-anchor="middle" font-size="17" font-weight="bold">ENABLE</text>
+<path d="M182,170 L388,170" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="285" y="160" text-anchor="middle" font-size="12">transfer = 1 (latch addr/write/wdata)</text>
+<path d="M512,170 L718,170" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="615" y="160" text-anchor="middle" font-size="12">always</text>
+<path d="M760,110 C760,40 800,40 800,112" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="780" y="32" text-anchor="middle" font-size="12">pready = 0 (wait state)</text>
+<path d="M780,232 C780,330 120,330 120,232" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="450" y="350" text-anchor="middle" font-size="12">pready = 1, transfer = 0: done pulse, capture rdata on reads</text>
+<path d="M730,120 C650,70 580,70 500,120" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="615" y="64" text-anchor="middle" font-size="12">pready = 1, transfer = 1 (back-to-back)</text>
+<text x="120" y="197" text-anchor="middle" font-size="11" fill="#555" font-family="monospace">psel=0</text><text x="120" y="211" text-anchor="middle" font-size="11" fill="#555" font-family="monospace">penable=0</text>
+<text x="450" y="197" text-anchor="middle" font-size="11" fill="#555" font-family="monospace">psel=1</text><text x="450" y="211" text-anchor="middle" font-size="11" fill="#555" font-family="monospace">penable=0</text>
+<text x="780" y="197" text-anchor="middle" font-size="11" fill="#555" font-family="monospace">psel=1</text><text x="780" y="211" text-anchor="middle" font-size="11" fill="#555" font-family="monospace">penable=1</text>
+</svg>
